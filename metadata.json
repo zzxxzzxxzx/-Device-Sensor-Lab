@@ -1,0 +1,6 @@
+{
+  "name": "Device & Sensor Lab",
+  "description": "Offline Android hardware diagnostics, live battery & power telemetry, real-time sensor inspector, and interactive hardware testing suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

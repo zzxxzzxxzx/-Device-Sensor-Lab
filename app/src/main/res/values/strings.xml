@@ -1,0 +1,151 @@
+<resources>
+    <string name="app_name">Device &amp; Sensor Lab</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_battery">Battery</string>
+    <string name="tab_sensors">Sensors</string>
+    <string name="tab_lab">Lab</string>
+
+    <!-- Screen Titles -->
+    <string name="title_dashboard">Device Dashboard</string>
+    <string name="title_battery">Battery &amp; Power</string>
+    <string name="title_sensors">Sensor Inventory</string>
+    <string name="title_lab">Hardware Lab</string>
+
+    <!-- Actions & Accessibility -->
+    <string name="action_settings">Open Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_exit">Exit</string>
+
+    <!-- Dashboard -->
+    <string name="section_device_identity">Device Identity</string>
+    <string name="section_memory_storage">Memory &amp; Storage</string>
+    <string name="section_display_specs">Display Specifications</string>
+    <string name="label_manufacturer">Manufacturer</string>
+    <string name="label_android_version">Android OS</string>
+    <string name="label_api_level">API Level</string>
+    <string name="label_security_patch">Security Patch</string>
+    <string name="label_hardware_board">Hardware / Board</string>
+    <string name="label_cpu_cores">CPU Cores</string>
+    <string name="label_system_uptime">System Uptime</string>
+    <string name="label_supported_abis">Supported ABIs</string>
+    <string name="label_ram">System RAM</string>
+    <string name="label_internal_storage">Internal Storage</string>
+    <string name="label_used">Used</string>
+    <string name="label_available">Avail</string>
+    <string name="label_free">Free</string>
+    <string name="label_total">Total</string>
+    <string name="label_low_memory_warning">Low Memory State Active</string>
+    <string name="label_resolution">Resolution</string>
+    <string name="label_density">Density</string>
+    <string name="label_refresh_rate">Refresh Rate</string>
+    <string name="label_hdr_capabilities">HDR Capabilities</string>
+    <string name="label_wide_color_gamut">Wide Color Gamut</string>
+    <string name="value_none">None</string>
+    <string name="value_supported">Supported</string>
+    <string name="value_standard_srgb">Standard sRGB</string>
+
+    <!-- Battery & Power -->
+    <string name="section_live_telemetry">Live Power Telemetry</string>
+    <string name="section_power_chart">Real-Time Power Trace</string>
+    <string name="label_wattage">Live Power</string>
+    <string name="label_current">Current</string>
+    <string name="label_voltage">Voltage</string>
+    <string name="label_temperature">Temperature</string>
+    <string name="label_level">Battery Level</string>
+    <string name="label_power_source">Power Source</string>
+    <string name="label_health">Health</string>
+    <string name="label_cycle_count">Cycle Count</string>
+    <string name="label_technology">Chemistry</string>
+    <string name="label_min">MIN</string>
+    <string name="label_avg">AVG</string>
+    <string name="label_max">MAX</string>
+    <string name="chart_mode_watts">Watts (W)</string>
+    <string name="chart_mode_current">Current (mA)</string>
+    <string name="battery_waiting_samples">Collecting power telemetry samples…</string>
+    <string name="battery_status_charging">Charging</string>
+    <string name="battery_status_discharging">Discharging</string>
+    <string name="battery_status_full">Full</string>
+    <string name="battery_status_not_charging">Not Charging</string>
+    <string name="battery_status_unknown">Unknown</string>
+
+    <!-- Sensors -->
+    <string name="filter_all">All</string>
+    <string name="filter_motion">Motion</string>
+    <string name="filter_environment">Environment</string>
+    <string name="filter_position">Position</string>
+    <string name="sensors_search_hint">Search sensors by name or vendor…</string>
+    <string name="sensors_empty_title">No Matching Sensors</string>
+    <string name="sensors_empty_subtitle">This device or emulator has no sensors in this category.</string>
+    <string name="label_power_draw">Power</string>
+    <string name="label_max_range">Max Range</string>
+    <string name="label_resolution_short">Resolution</string>
+    <string name="label_vendor">Vendor</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="sensor_live_inspector">Live Sensor Stream</string>
+    <string name="sensor_waiting_events">Awaiting hardware sensor events… Move or tilt the device to trigger updates.</string>
+    <string name="sensor_one_shot_notice">One-shot trigger sensor: only emits when triggered by hardware events.</string>
+
+    <!-- Hardware Lab -->
+    <string name="lab_intro">Interactive offline diagnostic utilities using native Android hardware APIs.</string>
+    <string name="lab_tool_multitouch">Multi-Touch</string>
+    <string name="lab_tool_multitouch_desc">Simultaneous finger tracking with coordinates &amp; pointer IDs</string>
+    <string name="lab_tool_display">Display Test</string>
+    <string name="lab_tool_display_desc">Dead pixel, color uniformity &amp; gray gradient fullscreen suite</string>
+    <string name="lab_tool_haptics">Haptics</string>
+    <string name="lab_tool_haptics_desc">Test actuator waveforms, clicks, and sustained pulse</string>
+    <string name="lab_tool_audio">Stereo Audio</string>
+    <string name="lab_tool_audio_desc">440 Hz pure sine wave Left, Right &amp; Dual channel sweep</string>
+
+    <!-- Multi-Touch Test -->
+    <string name="multitouch_active_points">ACTIVE TOUCHES</string>
+    <string name="multitouch_instruction">Touch the screen with one or more fingers</string>
+    <string name="multitouch_exit_hint">Tap Exit or press Back to leave</string>
+
+    <!-- Display Test -->
+    <string name="display_test_tap_hint">Tap anywhere to cycle • Long-press or Back to exit</string>
+
+    <!-- Haptics Test -->
+    <string name="haptics_title">Haptics &amp; Vibration Lab</string>
+    <string name="haptics_unavailable">No vibration motor detected on this device.</string>
+    <string name="haptics_tick">Tick</string>
+    <string name="haptics_tick_desc">Crisp 10ms micro-detent</string>
+    <string name="haptics_heavy_click">Heavy Click</string>
+    <string name="haptics_heavy_click_desc">High-impact confirmation</string>
+    <string name="haptics_double_click">Double Click</string>
+    <string name="haptics_double_click_desc">Dual rhythmic tactile pulse</string>
+    <string name="haptics_pulse">1s Pulse</string>
+    <string name="haptics_pulse_desc">Continuous 1000ms sweep</string>
+    <string name="haptics_amplitude_supported">Amplitude Control: Supported</string>
+    <string name="haptics_amplitude_basic">Amplitude Control: Basic On/Off</string>
+
+    <!-- Audio Stereo Test -->
+    <string name="audio_title">440 Hz Stereo Audio Lab</string>
+    <string name="audio_subtitle">Pure 16-bit PCM sine wave synthesized via native AudioTrack.</string>
+    <string name="audio_left">Left</string>
+    <string name="audio_both">Both</string>
+    <string name="audio_right">Right</string>
+    <string name="audio_stop">Stop Tone</string>
+    <string name="audio_playing_left">Playing: Left Channel Only (440 Hz)</string>
+    <string name="audio_playing_right">Playing: Right Channel Only (440 Hz)</string>
+    <string name="audio_playing_both">Playing: Both Channels Stereo (440 Hz)</string>
+    <string name="audio_idle">Idle — Select a channel to test speaker separation</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Lab Settings</string>
+    <string name="settings_theme_section">Appearance &amp; Theme</string>
+    <string name="settings_sampling_section">Telemetry Sampling Rate</string>
+    <string name="settings_temp_unit_section">Temperature Unit</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="sampling_normal">Normal (1.0s)</string>
+    <string name="sampling_fast">Fast (500ms)</string>
+    <string name="sampling_high">High (200ms)</string>
+    <string name="unit_celsius">Celsius (°C)</string>
+    <string name="unit_fahrenheit">Fahrenheit (°F)</string>
+</resources>
